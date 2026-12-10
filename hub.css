@@ -1,0 +1,83 @@
+:root{--hub-forest:#1E5631;--hub-green:#1E5631;--hub-cream:#f6f0fc;--hub-gold:#dbc9f4;--hub-mint:#e9f3eb;--hub-ink:#172d26;--hub-line:#647c6e}
+body{margin:0;color:var(--hub-ink);overflow-wrap:break-word}
+[hidden]{display:none!important}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #4B2E83!important;outline-offset:3px!important;box-shadow:0 0 0 3px white!important}
+.hub-bar{background:#1E5631;color:white;font:600 1rem/1.5 system-ui,sans-serif;border-bottom:4px solid #dbc9f4;position:relative;z-index:50;grid-column:1/-1}
+.hub-bar nav{background:transparent;color:inherit;position:static;border:0;margin:0 auto;max-width:71rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem;padding:.28rem clamp(1rem,4vw,2rem);width:100%;box-sizing:border-box}
+.hub-bar a{color:white!important;text-decoration:underline!important;text-underline-offset:.18em;display:inline-flex;align-items:center;min-height:44px;padding:.25rem .18rem;background:transparent;border:0;font:inherit}
+.hub-bar a:focus-visible{outline-color:#dbc9f4!important;box-shadow:none!important}
+.hub-result{box-sizing:border-box;background:#1E5631;color:#fff!important;border-left:.45rem solid #dbc9f4;border-radius:.75rem;padding:clamp(.9rem,4vw,1.45rem);margin:1rem 0;max-width:38rem}
+.hub-result h2,.hub-result p,.hub-result strong{color:white!important;margin:.3rem 0}
+.hub-result .hub-score{display:block;font-size:clamp(1.75rem,7vw,2.75rem);line-height:1.2}
+.hub-submit{max-width:62ch;margin:.75rem 0 1.25rem}
+.hub-skip{position:absolute;left:.75rem;top:.75rem;transform:translateY(-200%);background:white;color:#1E5631;padding:.7rem 1rem;z-index:500}
+.hub-skip:focus{transform:none}
+@media print{.hub-bar,.hub-submit,.hub-skip{display:none!important}.hub-result{border:2px solid #1E5631;background:white}.hub-result h2,.hub-result p,.hub-result strong{color:black!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:root{--hub-purple:#4B2E83;--hub-forest:#1E5631;--hub-lavender:#eee3fb}
+.hub-bar{border-bottom-color:#b79bdf}
+.hub-result{background:#4B2E83;border-left-color:#cdb5ee}
+@media print{.hub-result{background:white;border-color:#4B2E83}}
+/* Shared lab coach. The adjacent tip carries the information, not the decoration. */
+.coach-strip{display:grid;grid-template-columns:3.45rem minmax(0,1fr);align-items:center;gap:.25rem .75rem;max-width:min(100% - 2rem,64rem);margin:.8rem auto;padding:.4rem .85rem .4rem .55rem;color:#2a2040;background:#f6f0fc;border:1px solid #a592bb;border-inline-start:.26rem solid #4B2E83;border-radius:.62rem;font:400 1rem/1.5 system-ui,sans-serif;box-sizing:border-box}
+.coach-strip img{display:block;width:100%;height:auto;max-width:3.45rem}
+.coach-strip p{margin:0;color:inherit}
+.coach-strip strong{color:#4B2E83}
+.home-main .coach-strip,#lesson-intro .coach-strip{max-width:none;margin-inline:0}
+@media(max-width:390px){.coach-strip{grid-template-columns:2.65rem minmax(0,1fr);gap:.2rem .55rem;padding-inline:.4rem .65rem}.coach-strip img{max-width:2.65rem}}
+@media print{.coach-strip,.coach-move-art,.coach-technique-art{display:none!important}}
+/* Post-assessment mascot achievements. Score receipts above remain unchanged. */
+coach-achievement{display:block;max-width:38rem;margin:1rem 0 1.35rem}
+coach-achievement[hidden],coach-achievement:not([score]){display:none!important}
+.coach-achievement-card{display:grid;grid-template-columns:minmax(4.8rem,8.5rem) minmax(0,1fr);gap:.8rem 1rem;align-items:center;background:#f6f0fc;color:#2a2040;border:1px solid #a592bb;border-inline-start:.28rem solid #4B2E83;border-radius:.75rem;padding:clamp(.55rem,2vw,1rem);font:1rem/1.5 system-ui,sans-serif;text-align:left}
+coach-achievement[data-level="1"] .coach-achievement-card,coach-achievement[data-level="2"] .coach-achievement-card{background:#edf5ed;border-inline-start-color:#1E5631}
+.coach-achievement-stage{position:relative;isolation:isolate;display:grid;place-items:center;min-width:0;width:100%;aspect-ratio:4/3;border-radius:.55rem}
+.coach-achievement-mascot{display:block;width:100%;height:auto;position:relative;z-index:1;max-height:7.5rem;object-fit:contain}
+.coach-achievement-copy{min-width:0}
+.coach-achievement-copy p{margin:.15rem 0;color:inherit}
+.coach-achievement-copy .coach-achievement-level{font-weight:750;font-size:.875rem;letter-spacing:.03em;color:#4B2E83}
+.coach-achievement-copy .coach-achievement-name{font:700 clamp(1.2rem,4.5vw,1.8rem)/1.12 Georgia,serif;color:#4B2E83;margin:.18rem 0 .34rem}
+.coach-achievement-copy .coach-achievement-detail{font-size:.98rem}
+.coach-achievement-controls{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem}
+.coach-achievement-controls button{appearance:none;min-height:44px;padding:.3rem .57rem;border-radius:.38rem;background:white;color:#4B2E83;border:1px solid #4B2E83;font:700 .875rem/1.25 system-ui,sans-serif;text-align:center;cursor:pointer}
+.coach-achievement-controls button:hover{background:#4B2E83;color:white}
+.coach-achievement-status:empty{display:none}
+.coach-achievement-status{font-size:.88rem}
+coach-achievement[data-level="5"] .coach-achievement-stage{background:#ecddfa}
+.coach-achievement-confetti{position:absolute;z-index:2;font-size:clamp(.7rem,2vw,1.05rem);font-weight:750;line-height:1;color:#4B2E83;left:var(--lx,12%);top:var(--ly,13%);transform:rotate(var(--rot,0deg));pointer-events:none}
+.coach-achievement-confetti:nth-of-type(2){--lx:78%;--ly:9%;--rot:12deg;color:#1E5631}
+.coach-achievement-confetti:nth-of-type(3){--lx:87%;--ly:48%;--rot:27deg}
+.coach-achievement-confetti:nth-of-type(4){--lx:8%;--ly:68%;--rot:-16deg;color:#1E5631}
+.coach-achievement-confetti:nth-of-type(5){--lx:78%;--ly:74%;--rot:27deg}
+.coach-achievement-confetti:nth-of-type(6){--lx:38%;--ly:6%;--rot:22deg;color:#1E5631}
+@keyframes coach-victory-hop{
+ 0%,100%{transform:translate(0,0) rotate(0)}
+ 13%{transform:translate(-4%,-9%) rotate(-9deg)}
+ 26%{transform:translate(-6%,1%) rotate(-5deg)}
+ 41%{transform:translate(3%,-12%) rotate(11deg)}
+ 54%{transform:translate(7%,1%) rotate(7deg)}
+ 68%{transform:translate(-3%,-8%) rotate(-7deg)}
+ 81%{transform:translate(0,0) rotate(3deg)}
+}
+@keyframes coach-fanfare-rise{
+ 0%{transform:translate(0,8px) rotate(var(--rot,0deg));opacity:.74}
+ 45%{transform:translate(0,-8px) rotate(var(--rot,0deg));opacity:1}
+ 100%{transform:translate(0,0) rotate(var(--rot,0deg));opacity:1}
+}
+.coach-achievement-dance .coach-achievement-mascot{animation:coach-victory-hop 1.85s ease-in-out 1 both}
+.coach-achievement-dance .coach-achievement-confetti{animation:coach-fanfare-rise 1.15s ease-out both;animation-delay:calc(var(--piece)*.055s)}
+@media(max-width:440px){.coach-achievement-card{grid-template-columns:minmax(4.2rem,6.3rem) minmax(0,1fr);gap:.65rem}.coach-achievement-mascot{max-height:6.3rem}}
+@media(max-width:320px){.coach-achievement-card{grid-template-columns:1fr}.coach-achievement-stage{max-width:6rem}}
+@media(prefers-reduced-motion:reduce){.coach-achievement-stage *{animation:none!important;transition:none!important}.coach-achievement-controls .coach-replay{display:none!important}}
+@media print{coach-achievement{display:none!important}}
+/* Different coach illustrations mark instructional stations, not test answers. */
+.station-coach-heading{display:grid;grid-template-columns:minmax(3.35rem,5.5rem) minmax(0,1fr);gap:.5rem .8rem;align-items:center;margin:0 0 .62rem;min-width:0;text-align:left}
+.station-coach-heading>div,.station-coach-heading>span{min-width:0}
+.station-coach-heading h1,.station-coach-heading h2,.station-coach-heading h3{margin-block:.12rem}
+.station-coach-art{width:100%;height:auto;display:block;object-fit:contain;border-radius:.45rem}
+.station summary .station-coach-heading{padding-inline-end:1.1rem;margin:0}
+.station summary .station-coach-heading .eyebrow,.station summary .station-coach-heading strong{padding-inline-end:0}
+.thesis-station-coach{float:inline-end;width:min(23%,7rem);margin:.05rem 0 .42rem .72rem}
+@media(max-width:390px){.station-coach-heading{grid-template-columns:minmax(2.85rem,4.25rem) minmax(0,1fr);gap:.4rem .58rem}.station summary .station-coach-heading{padding-inline-end:.7rem}.station summary .station-coach-heading small{margin-inline-end:0}}
+@media(max-width:320px){.station-coach-heading{grid-template-columns:3.1rem minmax(0,1fr)}}
+@media print{.station-coach-art{display:none!important}.station-coach-heading{display:block}}

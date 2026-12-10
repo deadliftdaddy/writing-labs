@@ -1,0 +1,31 @@
+.intro-lab h3{color:#4B2E83;font-size:1.25rem;margin:.65rem 0 .4rem}
+.intro-lab h4{color:#4B2E83;font-size:1.12rem;margin:.15rem 0 .45rem}
+.intro-nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;padding:.6rem 0;border-bottom:1px solid #647c6e}
+.intro-nav a{display:inline-flex;align-items:center;font-weight:700;min-height:44px;text-decoration:underline}
+.intro-model p:last-child,.intro-techniques p:last-child{margin-bottom:0}
+.intro-moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem}
+.intro-moves div{background:#e9f3eb;border-radius:.6rem;padding:.65rem 1rem;border:1px solid #647c6e}
+.intro-moves dt{font-weight:750;color:#4B2E83}.intro-moves dd{margin:0}
+.intro-example{border-left:3px solid #4B2E83;padding-left:.65rem}
+.intro-note{color:#40584c}.intro-lab .intro-set{background:white;border:1px solid #647c6e;border-radius:.75rem;padding:clamp(.75rem,3vw,1.25rem);margin:1rem 0}
+.intro-passage{background:#f6f0fc;border-left:.3rem solid #4B2E83;padding:.75rem 1rem;margin:1rem 0;scroll-margin-top:1rem}
+.intro-passage h4{margin-top:0}.intro-passage ol{padding-left:1.5rem;margin:.5rem 0}.intro-passage li+li{margin-top:.45rem}
+.intro-lab .quiz-form fieldset{margin:1rem 0;padding:.6rem .8rem}
+.intro-lab .quiz-form fieldset p{margin:.25rem 0 .45rem}
+.intro-lab .quiz-form fieldset label{margin:0;min-width:0}
+.intro-lab .quiz-form select{display:block;min-height:44px;background:white;color:#172d26;border:1px solid #647c6e;border-radius:.35rem;font:inherit;padding:.35rem .45rem;width:min(100%,23rem)}
+.intro-lab select:disabled{background:#f3eef9;color:#172d26;opacity:1}
+.intro-lab .intro-select-label{display:block;font-weight:650;min-height:0}
+.intro-feedback{margin:.55rem 0 0;padding:.4rem .65rem;background:#e9f3eb;border-left:3px solid #4B2E83}
+.intro-feedback:empty,.intro-summary:empty{display:none}
+.intro-summary{font-weight:700;margin:.5rem 0}
+.intro-actions{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
+.intro-lab .intro-reset{margin:1rem 0}.intro-lab .intro-reset summary{cursor:pointer;min-height:44px;text-decoration:underline;text-underline-offset:.16em}
+.intro-lab h2,.intro-lab h3,.intro-lab [tabindex]{scroll-margin-top:1rem}
+.intro-moves{gap:1rem}
+.intro-moves div{padding:.75rem;background:#eef6ed}
+.intro-moves dt{font-size:1.22rem}
+.intro-moves dt span{display:block;padding:.15rem .15rem 0}
+.intro-moves dd{padding:0 .15rem .35rem}
+.coach-move-art{display:block;width:min(100%,11rem);height:auto;margin:0 0 .48rem;border-radius:.55rem}
+.coach-technique-art{display:block;width:min(100%,8.8rem);height:auto;margin:0 0 .6rem;border-radius:.5rem}

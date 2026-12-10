@@ -1,0 +1,11 @@
+:root{--ink:#262034;--muted:#4f465d;--teal:#1E5631;--navy:#4B2E83;--blue:#4B2E83;--dark:#4B2E83;--green:#1E5631;--mint:#e6f2e8;--accent:#f0e6fd;--wash:#f6f3fa;--line:#867793;--paper:#fdfbff;--paper-deep:#ede4f5;--cream:#fbf8ff;--soft:#e9f3eb;--canvas:#f2edf7;--coral:#4B2E83;--coral-dark:#382064;--lime:#d9eddd;--yellow:#e6d8f8;--gold:#4B2E83;--blue-soft:#eee6f6}
+body.thesis-trail,body.about{background:#f6f3fa}
+body.about{--gold:#eee3fb;--paper:#f7f2fc;--rule:rgba(75,46,131,.24)}
+body.thesis-trail #root a:link,body.about #root a:link{text-decoration:underline;text-underline-offset:.18em}
+body.about .portrait-tape{background:#d7c0f1}
+body.thesis-trail .progress-list .current .step-dot{box-shadow:0 0 0 5px rgb(75 46 131 / .16)}
+.brand-mark{background-color:#e6d8f8!important;color:#4B2E83!important}
+.result-hero,.certificate,.certificate-sheet{border-top:4px solid #ad93cf}
+.hub-bar a{white-space:normal}
+.lab-header .header-inner{min-width:0}
+@media(max-width:390px){.lab-header .header-inner{flex-wrap:wrap;gap:.5rem}.hub-bar nav{gap:.1rem .7rem}}
