@@ -1,0 +1,53 @@
+/* Course FAQ. Loads after canvas-theme.css and reuses its cards, banner, and colors. */
+html{color-scheme:light;background:#fff;scroll-padding-top:16px}
+body{background:#fff}
+.hub-bar nav{justify-content:flex-start;gap:.25rem 1.5rem}
+.faq-banner{grid-template-columns:minmax(0,1.9fr) minmax(0,.6fr);padding-block:clamp(20px,3vw,32px)}
+.faq-banner figure img{width:min(100%,190px)}
+#finder{margin-top:1.1rem}
+#finder>label{display:block;font-weight:700;margin-bottom:.3rem}
+.search-row{display:flex;gap:8px;max-width:34rem}
+#q{flex:1;min-width:0;min-height:48px;padding:.5rem .9rem;font-size:1.0625rem;color:#222;background:#fff;border:2px solid #fff;border-radius:8px;box-sizing:border-box;-webkit-appearance:none;appearance:none}
+#q::placeholder{color:#5c5668;opacity:1}
+#q::-webkit-search-cancel-button{display:none}
+#clear{min-height:48px;padding:.5rem 1rem;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font-size:1rem;font-weight:700;cursor:pointer}
+#sections{border:0;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+#sections[hidden]{display:none}
+#sections legend{font-weight:700;padding:0;margin-bottom:.3rem}
+#sections label{position:relative;display:inline-flex}
+#sections input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#sections span{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;box-sizing:border-box;padding:.4rem .9rem;border:2px solid #fff;border-radius:8px;font-weight:700}
+#sections small{font-size:.875rem;font-weight:400}
+#sections input:checked+span{background:#fff;color:#4B2E83}
+#sections input:focus-visible+span,.faq-banner :is(#q,#clear):focus-visible{outline:3px solid #dbc9f4!important;outline-offset:3px!important;box-shadow:none!important}
+#status{margin:0 0 12px;font-weight:700}
+#status:empty{display:none}
+.topics ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 20px}
+.topics a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:.3rem .85rem;border:1px solid #4B2E83;border-radius:8px;text-decoration:none;font-size:1rem;background:#fff}
+.topics a:hover{background:#4B2E83;color:#fff}
+.faq-group{padding:8px 0 0}
+.qa,.week{border:1px solid #c9bedb;border-radius:8px;background:#fff;margin:0 0 10px}
+.qa summary,.week summary{display:flex;align-items:center;gap:12px;min-height:52px;box-sizing:border-box;padding:.6rem 1rem;font-weight:700;color:#222;cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker,.week summary::-webkit-details-marker{display:none}
+.qa summary::after,.week summary::after{content:"";flex:none;width:.55rem;height:.55rem;margin:0 .2rem 0 auto;border:solid #4B2E83;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px)}
+.qa[open]>summary::after,.week[open]>summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.qa[open]>summary{color:#4B2E83;border-bottom:1px solid #c9bedb}
+.a{padding:.9rem 1rem 1rem;max-width:70ch}
+.a p{margin:0 0 .8rem}
+.a ul,.a ol{margin:0 0 .8rem;padding-left:1.4rem}
+.a li+li{margin-top:.35rem}
+.a blockquote{margin:0 0 .8rem;padding:.8rem 1rem;background:#f5f5f5;border-radius:8px}
+.a .source{margin:0;color:#555;font-size:.9375rem}
+.sec-label{color:#1E5631;font-weight:700;margin-bottom:.3rem!important}
+[data-pick] .sec-label{display:none}
+[data-pick="20"] [data-section="36"],[data-pick="36"] [data-section="20"]{display:none}
+#due-section h3{color:#1E5631;margin:1.2rem 0 .6rem}
+.week .when{font-weight:400;color:#444}
+.week[data-now]>summary .when::after{content:" (this week)";font-weight:700;color:#1E5631}
+.week table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
+.week th,.week td{text-align:left;vertical-align:top;padding:.55rem 1rem;border-top:1px solid #ddd6e8}
+.week th{background:#f6f0fc;color:#4B2E83}
+.week :is(th,td):last-child{text-align:right}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:44rem){.faq-banner{grid-template-columns:minmax(0,1fr)}.faq-banner figure{display:none}.week :is(th,td){padding:.5rem .6rem}.week table{font-size:.9375rem}}
+@media print{.topics,#finder{display:none}}
