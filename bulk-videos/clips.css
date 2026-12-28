@@ -1,0 +1,12 @@
+/* Bulk's videos */
+.bulk-clip{margin:20px 0}.bulk-clip video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#F1EDF9;border:2px solid #4B2E83;border-radius:12px}
+.bulk-clip .bulk-clip-title,.bulk-clip .bulk-clip-label{margin:12px 0 8px}
+.bulk-clip .bulk-steps{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:8px 0 12px;padding:0}.bulk-clip .bulk-steps li{margin:0;padding:0}
+.bulk-clip .bulk-steps button{min-height:44px;padding:8px 14px;text-align:left;font:600 1rem/1.35 inherit;font-family:inherit;color:#4B2E83;background:#fff;border:1px solid #4B2E83;border-radius:8px;cursor:pointer}
+.bulk-clip .bulk-steps button:hover{background:#F1EDF9}.bulk-clip .bulk-steps button span{font-weight:400}.bulk-clip .bulk-steps button[aria-current=true]{background:#4B2E83;color:#fff}
+.bulk-clip details.bulk-transcript{border:0;margin:0;padding:0}.bulk-clip details.bulk-transcript>summary::after{content:none!important}
+.bulk-clip details.bulk-transcript>summary{list-style:disclosure-closed inside;min-height:44px;display:list-item;padding:10px 0;cursor:pointer;color:#4B2E83;font-weight:600}
+.bulk-clip button:focus-visible,.bulk-clip summary:focus-visible,.bulk-clip video:focus-visible,.bulk-panel>summary:focus-visible{outline:3px solid #a84b08;outline-offset:4px}
+.bulk-panel{max-width:1100px;margin:20px auto;padding:4px 20px;background:#fff;border:1px solid #cfc4e6;border-radius:12px}.bulk-panel>summary{min-height:44px;padding:12px 0;cursor:pointer;font-size:1.15rem;font-weight:700;color:#4B2E83}
+.bulk-clip details.bulk-transcript[open]>summary{list-style-type:disclosure-open}
+@media(max-width:1140px){.bulk-panel{margin:20px}}

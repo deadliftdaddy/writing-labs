@@ -51,7 +51,7 @@ function show(values,focus){
  const reset=make('button','Start a new attempt');reset.type='button';reset.className='action';reset.addEventListener('click',()=>{if(reset.dataset.armed!=='1'){reset.dataset.armed='1';reset.textContent='Click again to clear this result and start over';return;}{try{localStorage.removeItem(key)}catch{}location.reload()}});
  const achievement=make('coach-achievement');achievement.setAttribute('score',String(score/5));
  const top=make('div');top.append(receipt,note,achievement,review,make('p'),reset);results.replaceChildren(top);form.before(results);
- questions.forEach((q,i)=>{document.getElementById('feedback-'+i).textContent=(values[i]===q[2]?'Correct · 10 / 10. ':'Incorrect · 0 / 10. Correct answer: '+q[1][q[2]]+' ') + q[3]});
+ questions.forEach((q,i)=>{document.getElementById('feedback-'+i).textContent=(values[i]===q[2]?'Correct · 2 / 2. ':'Incorrect · 0 / 2. Correct answer: '+q[1][q[2]]+' ') + q[3]});
  if(focus)receipt.focus();
 }
 form.addEventListener('submit',event=>{event.preventDefault();const data=new FormData(form);const missing=questions.findIndex((_,i)=>!data.has('q'+i));if(missing!==-1){error.textContent='Choose an answer for question '+(missing+1)+' before scoring. No points have been deducted.';const input=list.querySelector('[name="q'+missing+'"]');input.setAttribute('aria-describedby','error');input.focus();return}const values=questions.map((_,i)=>Number(data.get('q'+i)));try{localStorage.setItem(key,JSON.stringify(values))}catch{}show(values,true)});
