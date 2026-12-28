@@ -14,4 +14,5 @@ footer{flex-wrap:wrap}.sources{flex-basis:100%;margin:0;padding:0}
 @media(max-width:780px){.example blockquote{margin:16px 0 16px 20px}.certificate{outline-offset:2px;margin:18px 5px}.certificate h1{font-size:30px}}
 @media(forced-colors:active){.token[aria-pressed=true]{outline:3px solid Highlight}.slot{border:2px dashed ButtonText}.feedback{border-left:4px solid CanvasText}}
 
-.lesson-animation{margin:28px 0}.case-animation{display:block;width:100%;border:0;background:#fffdf7;border-radius:6px}.case-animation:focus-visible{outline:3px solid #4B2E83;outline-offset:4px}
+/* Bulk's video clips */
+.bulk-clip{margin:28px 0}.bulk-clip video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#F1EDF9;border:2px solid #4B2E83;border-radius:12px}.clip-steps{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0;padding:0}.clip-steps li{margin:0;padding:0}.clip-steps button{min-height:44px;padding:8px 14px;text-align:left}.clip-steps button span{font-weight:400}.clip-steps button[aria-current=true]{background:#4B2E83;color:#fff}
