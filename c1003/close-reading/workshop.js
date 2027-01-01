@@ -41,8 +41,9 @@ function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); stored = t
 function say(t) { $('announcer').textContent = ''; setTimeout(() => { $('announcer').textContent = t; }, 40); }
 
 /* ---------- matching a student's quotation to the passage ---------- */
-const flat = s => s.normalize('NFKC').replace(/[‘’ʼ]/g, "'").replace(/[“”"]/g, '').replace(/(^|[^\p{L}\p{N}])'|'(?![\p{L}\p{N}])/gu, '$1').replace(/\s*[—–]\s*|\s*--\s*/g, ' - ').replace(/\s+/g, ' ').trim().toLowerCase();
+const flat = s => s.normalize('NFKC').replace(/\s*\/\s*/g, ' ').replace(/[‘’ʼ]/g, "'").replace(/[“”"]/g, '').replace(/(^|[^\p{L}\p{N}])'|'(?![\p{L}\p{N}])/gu, '$1').replace(/\s*[—–]\s*|\s*--\s*/g, ' - ').replace(/\s+/g, ' ').trim().toLowerCase();
 const trimEnds = s => s.replace(/^[\s.,;:!?'"-]+|[\s.,;:!?'"-]+$/g, '');
+const bare = s => flat(s).replace(/[^\p{L}\p{N}]/gu, '');                     // “The Birthmark” is the same title as “The Birth-Mark”
 const DOTS = /\[[^\]]*\]|…|\.\s?\.\s?\.(?:\s?\.)?/;
 const letter = s => s.replace(/\[(\p{L})\](?=\p{L})/gu, '$1');   // “[S]he” is a fair way to quote “she”
 function findPars(q) {                       // returns the number of every paragraph that has these words; an ellipsis may skip some
@@ -67,10 +68,12 @@ const findPar = q => findPars(q)[0] || 0;
 const obsPar = o => { const all = findPars(o.q); return all.includes(o.p) ? o.p : all[0] || 0; };   // repeated lines keep the paragraph the student picked
 function readQuotes(s) {                     // every quotation in the student's paragraph, with what we know about it
   const out = [], re = /[“"]([^“”"]+)[”"]([^“”"]*)/g;
+  const inner = STORY.title.match(/^(.*)‘(.+)’$/);                                // a title that has quotation marks inside it
+  if (inner) s = s.replace(new RegExp('(' + inner[1] + ')[“"](' + inner[2] + '[,.]?)[”"]', 'gi'), '$1‘$2’');
   const quiet = t => t.replace(/\b(Mr|Mrs|Ms|Dr|St|[A-Z])\./g, '$1 ');          // periods that don’t end a sentence
   for (const m of s.matchAll(re)) {
     const q = m[1].trim();
-    if (trimEnds(flat(q)) === trimEnds(flat(STORY.title))) continue;
+    if (bare(q) === bare(STORY.title)) continue;
     const plain = letter(q), parts = findWords(plain).length ? [plain] : plain.split(DOTS).filter(x => words(x));
     const found = parts.map(findWords), pars = found.map(a => a[0] || 0), c = /[.!?]$/.test(q) && /^\s+\p{Lu}/u.test(m[2]) ? undefined : [...quiet(m[2]).split(/[.!?]\s+(?=\p{Lu})|\n/u)[0].matchAll(/\(([^)]*)\)/g)].find(x => /\d|\bpars?\b/.test(x[1]) || x[1].includes(STORY.last));
     const nums = c ? [...c[1].matchAll(/\d+/g)].map(x => +x[0]) : [];
@@ -234,8 +237,8 @@ function response() {
 function drawPassage() {
   $('pars').innerHTML = STORY.passage.map(p => {
     const marks = [];
-    const low = p.text.toLowerCase();
-    for (const o of S.obs) { const q = trimQuote(o.q).replace(/[.,;:!?]+$/, '').toLowerCase(); if (!q || obsPar(o) !== p.n) continue; const i = low.indexOf(q); if (i >= 0) marks.push([i, i + q.length]); }
+    const low = p.text.replace(/\n/g, ' ').toLowerCase();
+    for (const o of S.obs) { const q = trimQuote(o.q).replace(/[.,;:!?]+$/, '').replace(/\s*\/\s*/g, ' ').toLowerCase(); if (!q || obsPar(o) !== p.n) continue; const i = low.indexOf(q); if (i >= 0) marks.push([i, i + q.length]); }
     marks.sort((a, b) => a[0] - b[0]);
     let out = '', at = 0;
     const bit = (a, b) => { let h = '', k = a; for (const [x, y] of p.em || []) { const s = Math.max(x, k), e = Math.min(y, b); if (s >= e) continue; h += esc(p.text.slice(k, s)) + '<em>' + esc(p.text.slice(s, e)) + '</em>'; k = e; } return h + esc(p.text.slice(k, b)); };
@@ -301,7 +304,7 @@ function readSelection() {
     const has = (c, x, y) => full.slice(x, y).split(c).length - 1;
     if (full[a - 1] === '“' && has('”', a, b) > has('“', a, b)) a--;      // keep dialogue marks in pairs
     if (/^[.,!?]?”/.test(full.slice(b)) && has('“', a, b) > has('”', a, b)) b = full.indexOf('”', b) + 1;
-    hits.push({q: full.slice(a, b), p: +el.dataset.n});
+    hits.push({q: full.slice(a, b).replace(/\n/g, ' / '), p: +el.dataset.n});   // a slash marks a line break in verse
   }
   if (!hits.length) return hidePick();
   pending = hits.length === 1 && words(hits[0].q) <= 30 ? hits[0] : null;
