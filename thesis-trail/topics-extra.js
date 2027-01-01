@@ -109,7 +109,7 @@ topic("student-loan-forgiveness", ["work", "school"],
     ["Targeting", "broad cancellation would also help high-earning graduates"],
     ["Root cause", "cancellation does not lower the price of college"],
     ["Alternatives", "income-based repayment can focus help on struggling borrowers"]],
-  [proCon("student loan debt"),
+  [overview("What Are the Pros and Cons of Student Loan Forgiveness?", "Peter G. Peterson Foundation", "https://www.pgpf.org/article/what-are-the-pros-and-cons-of-student-loan-forgiveness/", "A short list of arguments on both sides from a group focused on the national debt. It is from 2022, so check for newer policies."),
    evidence("Student Debt Cancellation IS Progressive: Correcting Empirical and Conceptual Errors", "Roosevelt Institute", "https://rooseveltinstitute.org/publications/student-debt-cancellation-is-progressive/", "Argues that cancellation helps people with the least wealth. Read it beside the Brookings article and compare how each one measures fairness."),
    evidence("Student Loan Forgiveness Is Regressive Whether Measured by Income, Education, or Wealth", "Brookings Institution", "https://www.brookings.edu/articles/student-loan-forgiveness-is-regressive-whether-measured-by-income-education-or-wealth", "Argues the opposite: broad forgiveness gives the most to people who are better off.")]);
 
@@ -162,7 +162,8 @@ topic("death-penalty", ["law"],
     ["Safeguards", "appeals and DNA testing can reduce mistakes"]],
   [proCon("death penalty"),
    evidence("Current Research Not Sufficient to Assess Deterrent Effect of the Death Penalty", "National Academies", "https://www.nationalacademies.org/news/current-research-not-sufficient-to-assess-deterrent-effect-of-the-death-penalty", "Explains why past studies cannot prove that the death penalty raises or lowers homicide rates."),
-   evidence("Capital Punishment, 2023: Statistical Tables (PDF)", "Bureau of Justice Statistics", "https://bjs.ojp.gov/document/cp23st.pdf", "Federal counts of death sentences and executions by state and year.")]);
+   evidence("Capital Punishment, 2023: Statistical Tables (PDF)", "Bureau of Justice Statistics", "https://bjs.ojp.gov/document/cp23st.pdf", "Federal counts of death sentences and executions by state and year."),
+   evidence("Most Americans Favor the Death Penalty for Those Convicted of Murder", "Pew Research Center", "https://www.pewresearch.org/politics/2026/08/06/most-americans-favor-the-death-penalty-for-those-convicted-of-murder/", "August 2026 survey results on support, fairness, and whether people think it prevents crime.")]);
 
 topic("felon-voting", ["law", "community"],
   "Should people with felony convictions be allowed to vote?",
@@ -243,7 +244,7 @@ topic("private-prisons", ["law", "work"],
     ["Flexibility", "governments can end a contract when needs change"],
     ["Oversight", "better contracts and monitoring can fix many problems"],
     ["Comparison", "public prisons also have serious safety problems"]],
-  [proCon("private prisons"),
+  [overview("Private Prisons, Explained", "The Conversation", "https://theconversation.com/private-prisons-explained-73038", "A researcher reviews claims about cost savings, quality, and the ethics of running prisons for profit."),
    evidence("Report on the Federal Bureau of Prisons’ Monitoring of Contract Prisons", "U.S. Department of Justice, Office of the Inspector General", "https://oig.justice.gov/news/doj-oig-releases-report-federal-bureau-prisons-monitoring-contract-prisons", "A 2016 federal comparison of safety in contract prisons and government-run prisons."),
    evidence("Examining the Inspector General’s Report on Private Prisons", "Reason Foundation", "https://reason.org/policy-brief/examining-the-inspector-generals-report-on-private-prisons/", "A libertarian group’s response to the federal report. Read the two together.")]);
 
@@ -276,8 +277,7 @@ topic("federal-marijuana", ["law", "health"],
     ["Road safety", "impaired driving is hard to measure and prevent"],
     ["Commercial pressure", "a national industry would have a reason to promote heavy use"],
     ["Unknowns", "researchers are still studying the effects of legalization"]],
-  [proCon("marijuana"),
-   evidence("The Federal Status of Marijuana and the Policy Gap with States", "Congressional Research Service", "https://www.everycrsreport.com/reports/IF12270.html", "Explains how state and federal laws conflict. Federal rules are changing, so check the date."),
+  [overview("The Federal Status of Marijuana and the Policy Gap with States", "Congressional Research Service", "https://www.everycrsreport.com/reports/IF12270.html", "Explains how federal and state laws differ and the choices Congress has. Updated in March 2026, so check for newer changes."),
    evidence("Cannabis Policy Impacts Public Health and Health Equity", "National Academies", "https://www.nationalacademies.org/publications/27766", "A 2024 expert report on the public-health effects of state policies.")]);
 
 /* ---------- INLAND EMPIRE ---------- */
@@ -418,6 +418,176 @@ topic("ie-joshua-trees", ["inland", "environment"],
    evidence("Cities Worry New Protections for the Joshua Tree Will Halt Housing in the High Desert", "Western City, League of California Cities", "https://www.westerncity.com/article/cities-worry-new-protections-joshua-tree-will-halt-housing-high-desert", "The cities’ side, with examples of costs and delays.")]);
 
 /* ---------- AREAS AND GENERAL SOURCES ---------- */
+/* ---------- SPECIFIC SOURCES FOR THE ORIGINAL TOPICS ----------
+   Each page below was opened and read on January 1, 2027, except the ProCon library page (the site blocks automated checks). */
+const library = overview("Britannica ProCon Debate Library", "Britannica ProCon", "https://www.britannica.com/procon", "Search the debate library for a quick overview of major arguments, background, and vocabulary before following the evidence.");
+
+/* School */
+sources["four-day-week"] = [
+  overview("Four-Day School Week Overview", "National Conference of State Legislatures", "https://www.ncsl.org/education/four-day-school-week-overview", "Lays out the benefits and drawbacks and explains why small rural districts have led the change."),
+  evidence("Can Four Equal Five? Assessing the Four-Day School Week", "RAND", "https://www.rand.org/pubs/research_briefs/RBA373-1.html", "Finds slower growth in test scores and small savings, but strong support from families."),
+  evidence("The Four-Day School Week: Are the Pros Worth the Cons?", "RAND", "https://www.rand.org/pubs/commentary/2023/04/the-four-day-school-week-are-the-pros-worth-the-cons.html", "A commentary that weighs teacher morale and hiring against learning losses and decides the costs are greater.")];
+sources["financial-literacy"] = [library,
+  evidence("More States Require Personal Finance. But Does It Actually Work?", "Education Week", "https://www.edweek.org/teaching-learning/more-states-require-personal-finance-but-does-it-actually-work/2026/06", "Explains why stand-alone courses with trained teachers help more than lessons tucked into other classes."),
+  evidence("Financial Literacy Requirements Linked to Better Youth Credit Outcomes", "Education Week", "https://www.edweek.org/teaching-learning/financial-literacy-requirements-linked-to-better-youth-credit-outcomes/2018/03", "Reports on credit scores after Georgia, Texas, and Idaho added requirements, with results that varied by state."),
+  evidence("Financial Education and the Debt Behavior of the Young", "Federal Reserve Bank of New York", "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr634.pdf", "A research paper with mixed results you can use on either side. Start with the abstract.")];
+sources["letter-grades"] = [
+  overview("What Is Standards-Based Grading, and How Does It Work?", "Education Week", "https://www.edweek.org/teaching-learning/what-is-standards-based-grading-and-how-does-it-work/2024/09", "Explains the alternative to letter grades, its benefits, and the concerns about research and college admissions."),
+  evidence("What Are Grades Really For? What Research Says About 4 Common Answers", "Education Week", "https://www.edweek.org/teaching-learning/what-are-grades-really-for-what-research-says-about-4-common-answers/2025/04", "Reviews what grades can and cannot show, including how well high school GPA predicts finishing college."),
+  evidence("Pros and Cons of the Letter Grading System", "The Week", "https://theweek.com/education/1022248/pros-and-cons-of-the-letter-grading-system", "Compares A-F grades with “un-grading.” Most of its examples come from colleges.")];
+
+/* Technology */
+sources["school-facial-recognition"] = [
+  overview("New York Bans Facial Recognition in Schools", "TIME", "https://time.com/6318033/new-york-bans-facial-recognition-schools", "Gives one district’s security reasons along with the privacy and civil rights concerns behind the 2023 ban."),
+  evidence("Does Facial Recognition Technology Make Schools Safer? What Educators Need to Know", "Education Week", "https://www.edweek.org/leadership/does-facial-recognition-technology-make-schools-safer-what-educators-need-to-know/2023/10", "Experts discuss safety, cost, privacy, and school climate. Most of them urge caution."),
+  evidence("Facial Recognition Risks ‘May Outweigh the Benefits’ for Schools", "K-12 Dive", "https://www.k12dive.com/news/school-facial-recognition-risks-report/691041/", "Summarizes the New York State report, which found little real-world evidence that the technology prevents violence.")];
+sources["student-data"] = [library,
+  evidence("Are Most Apps Schools Use Really ‘Unsafe’ for Children? Product Safety Group Says Yes", "Education Week", "https://www.edweek.org/technology/are-most-apps-schools-use-really-unsafe-for-children-product-safety-group-says-yes/2022/12", "Reports on a study that rated 96% of school apps unsafe. App makers do not respond here, so look for their side."),
+  evidence("Districts, Take Note: Privacy Is Rare in Apps Used in Schools", "Education Week", "https://www.edweek.org/technology/districts-take-note-privacy-is-rare-in-apps-used-in-schools/2023/07", "Shows how few schools check every app and why vetting is hard for districts."),
+  evidence("Spying on Students: School-Issued Devices and Student Privacy", "Electronic Frontier Foundation", "https://www.eff.org/wp/school-issued-devices-and-student-privacy", "A 2017 report from a digital rights advocacy group. It also describes some benefits and the industry’s arguments.")];
+sources["algorithmic-feeds"] = [
+  overview("How a California Law to Protect Kids Online Turned Into a First Amendment Battle", "CalMatters", "https://calmatters.org/economy/technology/2026/12/new-california-law-to-curb-teen-social-media-addiction/", "Covers the state, child advocates, tech companies, and free speech concerns. The case is active, so check for newer reporting."),
+  evidence("No More ‘Addictive Feeds’? How California Plans to Restrict Social Media for Teens in 2027", "KQED", "https://www.kqed.org/news/12112183/no-more-addictive-feeds-how-california-plans-to-restrict-social-media-for-teens-in-2027", "Explains what the law would change for users under 16, with a lawmaker’s reasons and Google’s objections.")];
+sources["ai-art-copyright"] = [
+  overview("Supreme Court Denies Artificial Intelligence Authorship Claim for Artwork Copyright", "National Constitution Center", "https://constitutioncenter.org/blog/supreme-court-denies-artificial-intelligence-authorship-claim-for-artwork-copyright", "Explains both sides of the 2026 Thaler case and why courts still require a human author."),
+  evidence("Copyright Office Releases Part 2 of Artificial Intelligence Report", "U.S. Copyright Office", "https://www.copyright.gov/newsnet/2025/1060.html", "States the government’s position: a person must add enough creative expression, and a prompt alone is not enough."),
+  evidence("Scholars’ Brief in Thaler v. Perlmutter", "U.S. Supreme Court", "https://www.supremecourt.gov/DocketPDF/25/25-449/383269/20251031153728121_25-449%20Amicus%20Brief.pdf", "Law professors argue that AI-generated works should be able to receive copyright. This is a persuasive legal brief, not a neutral report.")];
+sources["right-to-repair"] = [
+  overview("The ‘Right to Repair’ Has Its Moment", "Axios", "https://www.axios.com/2021/07/21/right-to-repair-moment", "A short 2021 introduction to what supporters and manufacturers say. Check for newer state laws."),
+  evidence("Nixing the Fix: An FTC Report to Congress on Repair Restrictions", "Federal Trade Commission", "https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf", "Section V gives manufacturers’ reasons, such as safety and security, and the agency’s response to them."),
+  evidence("How the Federal Trade Commission Can Use Section 5 to Strengthen the Right to Repair", "Berkeley Technology Law Journal", "https://btlj.org/wp-content/uploads/2023/06/0006-37-3-Carrier.pdf", "A law professor supports repair rights and answers safety and copyright objections. Start with the introduction.")];
+sources["varsity-esports"] = [
+  overview("Gamers Are the New High School Athletes: The Rise of Esports", "Education Week", "https://www.edweek.org/leadership/gamers-are-the-new-high-school-athletes-the-rise-of-esports/2018/05", "Supporters describe teamwork and belonging, while critics raise violence, screen time, and toxic chat."),
+  evidence("High Schools Are Changing the Playing Field with Esports", "Government Technology", "https://www.govtech.com/education/k-12/high-schools-are-changing-the-playing-field-with-esports.html", "Looks at scholarships, grades, and reaching students who do not play other sports, along with health and gender concerns.")];
+sources["deepfake-labels"] = [
+  overview("Labeling AI-Generated Content: Promises, Perils, and Future Directions", "MIT Media Lab", "https://www.media.mit.edu/publications/labeling-ai-generated-content-promises-perils-and-future-directions", "Explains what labels might do well and what could go wrong."),
+  evidence("Labeling AI-Generated Content May Not Change Its Persuasiveness", "Stanford HAI", "https://hai.stanford.edu/policy/labeling-ai-generated-content-may-not-change-its-persuasiveness", "In a study of about 1,500 people, labels did not make AI-written policy messages less persuasive. It tested text, not video."),
+  evidence("Why AI-Generated Content Labeling Mandates Fall Short", "Center for Data Innovation", "https://datainnovation.org/2024/12/why-ai-generated-content-labeling-mandates-fall-short/", "A technology policy think tank argues against required labels and suggests voluntary ones instead.")];
+sources["internet-utility"] = [
+  overview("The Net Neutrality Debate: Access to Broadband Networks", "Congressional Research Service", "https://www.everycrsreport.com/files/20191001_R40616_f51a02786f8a2b5e6ad851192a244d621a031ea7.html", "Explains both sides of treating broadband like a utility. It is from 2019, so pair it with the 2025 sources."),
+  evidence("Sixth Circuit Tosses Net Neutrality", "Broadband Breakfast", "https://broadbandbreakfast.com/sixth-circuit-tosses-net-neutrality", "Reports on the January 2025 court ruling, with reactions from regulators, a consumer advocate, and internet providers."),
+  evidence("After the Sixth Circuit, What’s Next for Broadband Oversight?", "Public Knowledge", "https://publicknowledge.org/after-the-sixth-circuit-whats-next-for-broadband-oversight/", "A consumer advocacy group argues that Congress should restore oversight of broadband.")];
+
+/* Environment */
+sources["carbon-fee"] = [
+  overview("What You Need to Know About a Federal Carbon Tax in the United States", "Columbia University Center on Global Energy Policy", "https://www.energypolicy.columbia.edu/publications/what-you-need-to-know-about-a-federal-carbon-tax-in-the-united-states/", "Explains how a carbon tax works and the trade-offs in how it is designed."),
+  evidence("Effects of a Carbon Tax on the Economy and the Environment", "Congressional Budget Office", "https://cbo.gov/publication/44223", "Shows how results depend on the way the money is used. It is from 2013, so look for newer numbers too.")];
+sources["nuclear-power"] = [
+  overview("Nuclear Energy Factsheet", "University of Michigan Center for Sustainable Systems", "https://css.umich.edu/publications/factsheets/energy/nuclear-energy-factsheet", "Gives current numbers on emissions, reliability, cost, construction delays, and waste."),
+  evidence("Advantages and Challenges of Nuclear Energy", "U.S. Department of Energy", "https://www.energy.gov/index.php/ne/articles/advantages-and-challenges-nuclear-energy", "Lists benefits and problems. This office’s job is to support nuclear energy, so consider its point of view."),
+  evidence("The Energy Debates: Nuclear Power", "Live Science", "https://www.livescience.com/5227-energy-debates-nuclear-power.html", "A plain-language look at waste, accidents, weapons, and cost. It is an older article, so check its facts against newer sources.")];
+sources["meatless-school-day"] = [
+  overview("Texas Agriculture Commissioner Criticizes ‘Meatless Monday’ School Meals", "Education Week", "https://www.edweek.org/leadership/texas-agriculture-commissioner-criticizes-meatless-monday-school-meals/2014/09", "Shows both sides of a real dispute between a state official and a school district."),
+  evidence("New York City Public Schools Join ‘Meatless Mondays’ Campaign", "Fortune", "https://fortune.com/2019/03/13/new-york-city-meatless-mondays/", "Covers the health and climate reasons and a key limit: the benefit depends on what replaces the meat.")];
+sources["car-free-centers"] = [
+  overview("What Happens to Local Business When Cars Are Banned from the Streets?", "IESE Business School", "https://www.iese.edu/insight/articles/low-emission-zones-business-commerce/", "Weighs cleaner air in central Madrid against lower in-store spending by visitors from outside the zone."),
+  evidence("Car-Free Streets Reduce Noise and Air Pollution. More Cities Should Have Them", "Carleton University", "https://carleton.ca/news/story/pedestrianized-streets-health-air-quality/", "Researchers compare air and noise on an Ottawa road with and without cars and argue for more car-free streets."),
+  evidence("Air Quality in Car-Free Areas", "New York City Environment & Health Data Portal", "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/car-free-zones/", "Shows which pollutants dropped after Times Square went car-free and which barely changed.")];
+sources["renewable-standard"] = [library,
+  evidence("100% Clean Electricity by 2035 Study", "National Renewable Energy Laboratory", "https://www.nrel.gov/analysis/100-percent-clean-electricity-by-2035-study", "Finds benefits larger than costs but a huge building effort. Its “clean” goal is broader than renewable power alone."),
+  evidence("Renewable Energy Mandates Reduce Carbon Dioxide Emissions—but at a Cost", "University of Chicago News", "https://news.uchicago.edu/story/renewable-energy-mandates-reduce-carbon-dioxide-emissions-cost", "Reports on a 2019 study that linked state renewable standards to higher electricity prices.")];
+sources["bottled-water"] = [library,
+  evidence("Disposable Plastic Water Bottle Evaluation Report", "National Park Service", "https://www.nps.gov/aboutus/foia/upload/Disposable-Plastic-Water-Bottle-Evaluation-Report_5_11_17.pdf", "Estimates how many bottles 23 parks kept out of use. The agency later said it lacked the data to confirm the findings."),
+  evidence("Study: Bottled Water Bans May Increase Consumption of Sugary Drinks", "WBUR", "https://www.wbur.org/news/2015/07/16/bottled-water-ban-sugary-drinks", "Describes what happened at the University of Vermont after its ban, including more sugary drinks and more bottles.")];
+
+/* Health */
+sources["sugary-drink-tax"] = [
+  overview("Does Taxing Sugary Drinks Result in Better Health Outcomes? What Some Cities Have Found", "PBS NewsHour", "https://www.pbs.org/newshour/show/does-taxing-sugary-drinks-result-in-better-health-outcomes-what-some-cities-have-found", "Presents health results from Philadelphia along with the industry’s objections."),
+  evidence("Cities with Soda Taxes Saw Sales of Sugary Drinks Fall as Prices Rose, Study Finds", "NPR", "https://www.npr.org/sections/health-shots/2024/01/06/1223243244/cities-with-soda-taxes-saw-sales-of-sugary-drinks-fall-as-prices-rose-study-find", "Reports on price and sales changes in five U.S. cities, with a response from the beverage industry."),
+  evidence("Soda Taxes Are a ‘No-Brainer’ for Public Health, Says the Author of a New Study on Them", "TIME", "https://time.com/5588227/soda-tax-philadelphia/", "Covers a 2019 Philadelphia study and the argument that the tax is unfair to low-income shoppers.")];
+sources["school-vaccinations"] = [
+  overview("A Look at Recent Changes to State Vaccine Requirements for School Children", "KFF", "https://www.kff.org/state-health-policy-data/a-look-at-recent-changes-to-state-vaccine-requirements-for-school-children/", "Explains which states are loosening or keeping requirements and what parents think. Laws are changing, so check dates."),
+  evidence("State Non-Medical Exemptions from School Immunization Requirements", "National Conference of State Legislatures", "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements", "Shows which states allow religious or personal exemptions and which allow only medical ones."),
+  evidence("With Childhood Vaccination Rates Falling, Debate on Religious Exemptions Grows", "Education Week", "https://www.edweek.org/policy-politics/with-childhood-vaccination-rates-falling-debate-on-religious-exemptions-grows/2025/09", "Gives the religious liberty case for exemptions and the warnings from public health experts."),
+  evidence("Coverage with Selected Vaccines and Exemption Rates Among Children in Kindergarten, 2023–24", "Centers for Disease Control and Prevention", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11486350", "Gives national and state numbers on vaccination and exemption rates.")];
+sources["daily-pe"] = [library,
+  evidence("Educating the Student Body: Summary", "National Academies", "https://www.nationalacademies.org/read/18314/chapter/2", "Recommends 60 active minutes a day, says PE alone is not enough, and lists barriers such as cost and testing."),
+  evidence("Physical Education", "Centers for Disease Control and Prevention", "https://www.cdc.gov/physical-activity-education/data-policy/", "Explains what PE teaches and reports that more PE time does not hurt academic achievement.")];
+sources["energy-drinks"] = [
+  overview("U.K. May Ban Sales of Energy Drinks to Kids Under 16", "NBC News", "https://www.nbcnews.com/news/us-news/uk-may-ban-sales-energy-drinks-kids-16-many-want-us-rcna156723", "Includes pediatricians who want limits and the beverage industry’s response. England has since decided to go ahead."),
+  evidence("Energy Drinks May Raise Kids’ Blood Pressure. What Would a Sales Ban Change?", "Science News", "https://sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine", "Reviews health studies and explains what a sales ban would not fix."),
+  evidence("Banning the Sale of High-Caffeine Energy Drinks to Children: Consultation Outcome", "GOV.UK", "https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children/outcome/banning-the-sale-of-high-caffeine-energy-drinks-to-children-consultation-outcome", "Explains England’s decision to ban sales to under-16s and answers objections from businesses.")];
+sources["daylight-saving"] = [
+  overview("Debatable: Permanent Daylight Saving Time", "Semafor", "https://semafor.com/article/07/16/2026/debatable-permanent-daylight-saving-time", "Sets the case for more evening light against concerns about dark mornings and sleep. Congress is still debating, so check for updates."),
+  evidence("Time for a Clock Change? Congress Considers Daylight Saving Time … Again", "The Conversation", "https://theconversation.com/time-for-a-clock-change-congress-considers-daylight-saving-time-again-287752", "A July 2026 article that explains both choices. The author favors permanent standard time.")];
+sources["junk-food-ads"] = [library,
+  evidence("Policies to Protect Children from the Harmful Impact of Food Marketing", "World Health Organization", "https://www.who.int/publications/i/item/9789240075412", "Download the 2023 guideline to see what the organization recommends and the research behind it."),
+  evidence("Competition, Advertising, and Health Claims: Legal and Practical Limits on Advertising Regulation", "Federal Trade Commission", "https://www.ftc.gov/sites/default/files/documents/public_statements/remarks/040312childads.pdf", "In this 2004 speech, an agency official argues that restricting food ads to children would be unlawful and ineffective."),
+  evidence("Protecting Young People from Junk Food Advertising", "American Journal of Public Health", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3483979", "Argues that the First Amendment should not block well-designed limits on ads aimed at young people.")];
+sources["mental-screening"] = [
+  overview("A Third of Public Schools Require Mental Health Screenings. Then What Happens?", "Education Week", "https://www.edweek.org/leadership/a-third-of-public-schools-require-mental-health-screenings-then-what-happens/2025/08", "Describes progress in some schools along with staff shortages and pushback from parents."),
+  evidence("One-Third of U.S. Public Schools Screen Students for Mental Health", "RAND", "https://www.rand.org/news/press/2025/07/one-third-of-us-public-schools-screen-students-for.html", "Summarizes a national survey of principals about screening and finding care."),
+  evidence("RFK Jr., McMahon Say School Mental Health Screenings Turn Students Into Patients", "Education Week", "https://www.edweek.org/leadership/rfk-jr-mcmahon-say-school-mental-health-screenings-turn-students-into-patients/2025/09", "Gives the case against screening from two Cabinet members and the response from school psychologists.")];
+sources["vaping-penalties"] = [
+  overview("Students Face Felony Charges, Expulsions as Texas Schools Ramp Up Fight Against Vaping", "The Texas Tribune", "https://www.texastribune.org/2019/12/17/texas-schools-vaping-surge-expulsions-felony-charges/", "School officials explain strict discipline, and legal experts argue for treatment. It is from 2019, and Texas law has changed since."),
+  evidence("Discipline Is Not the Answer", "Truth Initiative", "https://truthinitiative.org/sites/default/files/media/files/2025/09/Discipline%20Is%20Not%20the%20Answer%20Report%202025.pdf", "An anti-tobacco advocacy group argues for support and quitting programs instead of suspension.")];
+sources["organ-donation"] = [
+  overview("The Pros and Cons of ‘Opt Out’ Organ Donation", "The Week", "https://theweek.com/uk/35635/automatic-organ-donation-the-pros-and-cons", "A short summary of the arguments on both sides, with examples from the United Kingdom."),
+  evidence("Organ Donation: Opportunities for Action, Chapter 7", "National Academies", "https://www.nationalacademies.org/read/11643/chapter/9", "A 2006 expert committee explains why it thought an opt-out system was too early for the United States."),
+  evidence("Crowding-Out Effects of Opt-Out Defaults", "PNAS Nexus", "https://academic.oup.com/pnasnexus/article/4/10/pgaf311/8303887", "A 2025 study found no clear rise in deceased donors and a drop in living donors. Start with the abstract.")];
+
+/* Culture */
+sources["women-sports-pay"] = [library,
+  evidence("The U.S. Men’s and Women’s Soccer Teams Will Be Paid Equally Under a New Deal", "NPR", "https://www.npr.org/2022/05/18/1099697799/us-soccer-equal-pay-agreement-women", "Explains the 2022 agreement, including how World Cup prize money is shared."),
+  evidence("U.S. Women’s Soccer Won 4 World Cups. Now Can They Score Equal Pay?", "PBS NewsHour", "https://www.pbs.org/newshour/nation/u-s-womens-soccer-won-4-world-cups-now-can-they-score-equal-pay", "Covers the players’ 2019 lawsuit and part of the federation’s defense.")];
+sources["sports-gambling-ads"] = [
+  overview("Bill Would Ban Sports Betting Ads During Games and Forbid Bets on College Athletes", "ABC News", "https://abcnews.go.com/Health/wireStory/bill-ban-sports-betting-ads-games-forbid-bets-113667269", "Gives the reasons for a 2024 bill and the gambling industry’s objections."),
+  evidence("Americans Increasingly See Legal Sports Betting as a Bad Thing for Society and Sports", "Pew Research Center", "https://www.pewresearch.org/short-reads/2025/10/02/americans-increasingly-see-legal-sports-betting-as-a-bad-thing-for-society-and-sports/", "Use these survey results to show how public opinion changed between 2022 and 2025."),
+  evidence("AGA Statement on Introduction of SAFE Bet Act", "American Gaming Association", "https://www.americangaming.org/aga-statment-on-proposed-safe-bet-act/", "The gambling industry’s trade group explains why it opposes federal limits.")];
+sources["stadium-funding"] = [
+  overview("The Economics of Subsidizing Sports Stadiums", "Federal Reserve Bank of St. Louis", "https://www.stlouisfed.org/publications/page-one-economics/2017/05/01/the-economics-of-subsidizing-sports-stadiums", "A classroom-friendly explanation of what supporters claim and why most economists disagree."),
+  evidence("Do New NBA Arenas Pay Off? Oklahoma City Voters Are the Latest to Weigh This Question", "PBS NewsHour", "https://www.pbs.org/newshour/nation/voters-in-oklahoma-city-will-decide-whether-a-new-thunder-arena-is-worth-the-investment", "A 2023 example with arguments for keeping a team and against spending public money."),
+  evidence("Why the Federal Government Should Stop Spending Billions on Private Sports Stadiums", "Brookings", "https://www.brookings.edu/articles/why-the-federal-government-should-stop-spending-billions-on-private-sports-stadiums/", "Argues against the tax-free bonds that help pay for stadiums.")];
+sources["performance-drugs"] = [library,
+  evidence("Lifetime Doping Bans Not Legal, WADA President Says", "NBC Sports", "https://nbcsports.com/olympics/news/lifetime-doping-bans-not-legal-wada-president-says", "Explains why anti-doping leaders chose four-year bans in 2014 even though many people wanted lifetime ones."),
+  evidence("Radcliffe Calls for Life Bans After Doping Claims in Russia", "Irish Examiner", "https://www.irishexaminer.com/sport/othersport/arid-30653699.html", "A champion marathon runner supports life bans for athletes who cheat on purpose."),
+  evidence("Tougher Rules on Drugs in Sport Won’t Help Detect More Doping", "The Conversation", "https://theconversation.com/tougher-rules-on-drugs-in-sport-wont-help-detect-more-doping-35404", "A sports researcher argues that harsher penalties miss the real problem and favors education.")];
+sources["explicit-music-labels"] = [
+  overview("Tipper Gore, Twisted Sister and the Fight to Put Warning Labels on Music", "NPR", "https://www.npr.org/2025/09/12/nx-s1-5460888/music-parental-advisory-sticker-tipper-gore", "Tells how parents and musicians fought over labels in 1985 and connects the story to streaming."),
+  evidence("You Ask, We Answer: ‘Parental Advisory’ Labels", "NPR", "https://www.npr.org/sections/therecord/2010/10/29/130905176/you-ask-we-answer-parental-advisory---why-when-how", "Explains who decides what gets a label and why the system is voluntary.")];
+sources["esports-olympics"] = [
+  overview("Why Esports and the Olympics Still Have a Complicated Relationship", "South China Morning Post", "https://www.scmp.com/week-asia/health-environment/article/3137946/why-esports-and-olympics-still-have-complicated", "Includes Olympic leaders who worry about violent games and others who want popular games considered."),
+  evidence("Keep E-Sports Out of the Olympic Games", "Maclean’s", "https://macleans.ca/opinion/keep-e-sports-out-of-the-olympic-games/", "A former Olympian argues that esports do not fit the purpose of the Games."),
+  evidence("Sounds Like GAME OVER for Olympic Esports", "Sports Destination Management", "https://www.sportsdestinations.com/sports/esports/sounds-game-over-olympic-esports-37754", "Reports that the International Olympic Committee paused its esports plans in 2026. Check for newer decisions.")];
+sources["celebrity-politics"] = [
+  overview("Do Celebrity Endorsements Matter? A Look at the Role of Pop Stars in Modern Politics", "PBS NewsHour", "https://www.pbs.org/newshour/show/do-celebrity-endorsements-matter-a-look-at-the-role-of-pop-stars-in-modern-politics", "Discusses when endorsements can persuade voters and why their effect is hard to measure."),
+  evidence("Celebrities Strengthening Our Culture of Democracy", "Harvard Ash Center", "https://ash.harvard.edu/wp-content/uploads/2024/08/Ash-Center-Study_Celebrities-Strengthening-Our-Culture-of-Democracy_Final.pdf", "Finds that celebrities can raise voter registration. Much of the data is self-reported, so note that limit.")];
+
+/* Community */
+sources["compulsory-voting"] = [
+  overview("Democracy Reform Primer: Compulsory Voting", "University of Chicago Center for Effective Government", "https://effectivegov.uchicago.edu/primers/compulsory-voting", "Reviews research on turnout, fairness, invalid ballots, and whether voters become more engaged."),
+  evidence("Compulsory Voting", "International IDEA", "https://www.idea.int/data-tools/data/voter-turnout-database/compulsory-voting", "Shows which countries require voting, how they enforce it, and the main arguments on both sides."),
+  evidence("Telling Americans to Vote, or Else", "Brookings", "https://www.brookings.edu/articles/telling-americans-to-vote-or-else/", "An opinion essay that uses Australia as a model for the United States.")];
+sources["rent-control"] = [
+  overview("Some Studies Challenge Long-Held Views on Rent Control", "Rutgers University Bloustein School", "https://bloustein.rutgers.edu/some-studies-challenge-long-held-views-on-rent-control", "Covers research that supports rent rules along with critics who say the real problem is too little housing."),
+  evidence("What Does Economic Evidence Tell Us About the Effects of Rent Control?", "Brookings", "https://www.brookings.edu/articles/what-does-economic-evidence-tell-us-about-the-effects-of-rent-control/", "Finds that rent control helps current tenants at first but can make a city less affordable over time.")];
+sources["police-cameras"] = [
+  overview("Body-Worn Cameras: What the Evidence Tells Us", "National Institute of Justice", "https://nij.ojp.gov/topics/articles/body-worn-cameras-what-evidence-tells-us", "Explains the expected benefits and the weaknesses in early studies."),
+  evidence("Research on Body-Worn Cameras and Law Enforcement", "National Institute of Justice", "https://nij.ojp.gov/topics/articles/research-body-worn-cameras-and-law-enforcement", "Compares several studies and finds mixed results."),
+  evidence("Body Cameras Help Monitor Police but Can Invade People’s Privacy", "The Conversation", "https://theconversation.com/body-cameras-help-monitor-police-but-can-invade-peoples-privacy-160846", "A researcher explains the privacy risks for people who are recorded and how careful policies can help.")];
+sources["basic-income"] = [
+  overview("Can Universal Basic Income Work?", "Knowledge at Wharton", "https://knowledge.wharton.upenn.edu/article/universal-basic-income", "Uses the program in Stockton, California, to compare help for families with concerns about cost and wages."),
+  evidence("Basic Income Gives Money Without Strings. Here’s How People Spend It", "Scientific American", "https://www.scientificamerican.com/article/basic-income-gives-money-without-strings-heres-how-people-spend-it/", "Reports how people used the money and why studies disagree about its effect on work."),
+  evidence("Results from the City That Just Gave Away Cash", "NPR", "https://www.npr.org/sections/money/2021/03/09/975009239/results-from-the-city-that-just-gave-away-cash", "Shares first-year results from Stockton. Only 125 people received payments, so note the small size.")];
+sources["library-fines"] = [
+  overview("Not So Fine with Library Fines? A Look at the Overdue Debate", "EBSCO", "https://about.ebsco.com/blogs/ebscopost/not-so-fine-library-fines-look-overdue-debate", "Compares the case for fines, such as timely returns, with concerns about access for low-income readers."),
+  evidence("Why California Libraries Are Ditching Fines on Overdue Materials", "CalMatters", "https://calmatters.org/commentary/library-fines/", "A guest commentary that argues for reminders and automatic renewals instead of fines.")];
+sources["ranked-choice"] = [
+  overview("Academic Studies on Ranked-Choice Voting", "Ballotpedia", "https://ballotpedia.org/Academic_studies_on_ranked-choice_voting_(RCV)", "Collects studies and arguments on both sides and shows where the system is used."),
+  evidence("What We Know About Ranked-Choice Voting", "New America", "https://www.newamerica.org/insights/what-we-know-about-ranked-choice-voting/", "A 2021 research review that finds some benefits, though many are modest."),
+  evidence("Ranked Choice Voting Is a Bad Choice", "The Heritage Foundation", "https://www.heritage.org/election-integrity/report/ranked-choice-voting-bad-choice", "A conservative think tank argues against the system and prefers runoff elections.")];
+sources["minimum-wage"] = [
+  overview("The Federal Minimum Wage: Indexation", "Congressional Research Service", "https://www.everycrsreport.com/reports/R44667.html", "Explains how tying the wage to prices would work and the arguments for and against it."),
+  evidence("The Effects on Employment and Family Income of Increasing the Federal Minimum Wage", "Congressional Budget Office", "https://cbo.gov/publication/55410", "Estimates effects on pay, poverty, and jobs for three possible increases. It is from 2019."),
+  evidence("How Increasing the Federal Minimum Wage Could Affect Employment and Family Income", "Congressional Budget Office", "https://www.cbo.gov/publication/55681", "An interactive tool that lets you test different wage increases.")];
+sources["homeless-camping"] = [
+  overview("Many More Cities Ban Sleeping Outside Despite a Lack of Shelter Space", "Stateline", "https://stateline.org/2025/01/27/many-more-cities-ban-sleeping-outside-despite-a-lack-of-shelter-space/", "Gives supporters’ and critics’ reasons as about 150 cities passed or strengthened bans."),
+  evidence("Supreme Court Allowed Cities to Ban Camping. Here’s What Happened Next in California", "The Christian Science Monitor", "https://www.csmonitor.com/USA/Society/2025/0627/supreme-court-california-homeless-encampments", "Looks at how California cities used the 2024 ruling, with residents and advocates on both sides."),
+  evidence("Cicero Institute Brief in Grants Pass v. Johnson", "U.S. Supreme Court", "https://www.supremecourt.gov/DocketPDF/23/23-175/302212/20240304161555229_23-175%20Amicus%20BOM%20Cicero%20PDFA.pdf", "A policy group argues that cities need the power to ban street camps. This is a persuasive legal brief, not a neutral report.")];
+sources["community-service"] = [
+  overview("The Future of Service-Learning in Maryland Schools", "Scholars Strategy Network", "https://scholars.org/brief/future-service-learning-maryland-schools", "Reviews modest gains and possible harms from the first statewide service requirement."),
+  evidence("Community Service Requirements Seen to Reduce Volunteering", "Education Week", "https://www.edweek.org/teaching-learning/community-service-requirements-seen-to-reduce-volunteering/2013/08", "Reports that Maryland’s rule raised volunteering in 8th grade but lowered it for older students, and includes a critic of the study.")];
+
 window.THESIS_TRAIL_EXTRA = {
   areas: [
     { id: "work", icon: "$", label: "Work & money" },
